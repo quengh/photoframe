@@ -1,0 +1,5 @@
+{
+  "name": "LensLog AI",
+  "description": "Upload photos to automatically generate aesthetic frames with EXIF metadata (Camera, Lens, Settings) and AI-generated captions.",
+  "requestFramePermissions": []
+}
